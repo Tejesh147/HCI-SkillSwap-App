@@ -1,0 +1,366 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  
+  /* Base Colors - Using the provided palette */
+  --taupe: #B09E99;
+  --soft-blush: #FEE9E1;
+  --peach-fuzz: #FAD4C0;
+  --tropical-teal: #64B6AC;
+  --icy-aqua: #C0FDFB;
+  
+  /* Extended Palette - Complementary colors for depth */
+  --teal-dark: #4A9A91;
+  --teal-light: #7FC9C0;
+  --taupe-dark: #8B7A75;
+  --taupe-light: #D4C4BF;
+  --peach-dark: #F5C4A8;
+  --blush-dark: #FCD9C9;
+  --aqua-dark: #A0E8E5;
+  
+  /* Semantic Colors */
+  --background: #FEF9F6;
+  --foreground: #2D2A2E;
+  --card: #FFFFFF;
+  --card-foreground: #2D2A2E;
+  --popover: #FFFFFF;
+  --popover-foreground: #2D2A2E;
+  
+  /* Primary - Tropical Teal */
+  --primary: #64B6AC;
+  --primary-foreground: #FFFFFF;
+  --primary-hover: #4A9A91;
+  --primary-light: #7FC9C0;
+  
+  /* Secondary - Peach Fuzz */
+  --secondary: #FAD4C0;
+  --secondary-foreground: #2D2A2E;
+  --secondary-hover: #F5C4A8;
+  
+  /* Muted - Taupe */
+  --muted: #B09E99;
+  --muted-foreground: #5A5558;
+  --muted-light: #D4C4BF;
+  
+  /* Accent - Soft Blush */
+  --accent: #FEE9E1;
+  --accent-foreground: #2D2A2E;
+  --accent-hover: #FCD9C9;
+  
+  /* Success - Icy Aqua inspired */
+  --success: #64B6AC;
+  --success-foreground: #FFFFFF;
+  --success-light: #C0FDFB;
+  
+  /* Destructive */
+  --destructive: #E85D75;
+  --destructive-foreground: #FFFFFF;
+  --destructive-light: #F5A5B5;
+  
+  /* Borders & Inputs */
+  --border: rgba(176, 158, 153, 0.15);
+  --border-hover: rgba(176, 158, 153, 0.3);
+  --input: transparent;
+  --input-background: #FFFFFF;
+  --input-border: rgba(176, 158, 153, 0.2);
+  --input-focus: #64B6AC;
+  
+  /* Switch */
+  --switch-background: #B09E99;
+  --switch-active: #64B6AC;
+  
+  /* Typography */
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --font-weight-semibold: 600;
+  
+  /* Focus & Ring */
+  --ring: #64B6AC;
+  --ring-offset: #FEF9F6;
+  
+  /* Charts */
+  --chart-1: #64B6AC;
+  --chart-2: #FAD4C0;
+  --chart-3: #B09E99;
+  --chart-4: #FEE9E1;
+  --chart-5: #C0FDFB;
+  
+  /* Border Radius */
+  --radius: 0.75rem;
+  
+  /* Sidebar */
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #2D2A2E;
+  --sidebar-primary: #64B6AC;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #FEE9E1;
+  --sidebar-accent-foreground: #2D2A2E;
+  --sidebar-border: rgba(176, 158, 153, 0.15);
+  --sidebar-ring: #64B6AC;
+}
+
+.dark {
+  /* Base Colors - Dark mode variants */
+  --background: #1A1819;
+  --foreground: #F5F3F2;
+  --card: #242122;
+  --card-foreground: #F5F3F2;
+  --popover: #242122;
+  --popover-foreground: #F5F3F2;
+  
+  /* Primary - Tropical Teal (lighter for dark mode) */
+  --primary: #7FC9C0;
+  --primary-foreground: #1A1819;
+  --primary-hover: #64B6AC;
+  --primary-light: #9DD9D1;
+  
+  /* Secondary - Peach Fuzz (darker for contrast) */
+  --secondary: #D4A690;
+  --secondary-foreground: #1A1819;
+  --secondary-hover: #F5C4A8;
+  
+  /* Muted - Taupe (lighter for dark mode) */
+  --muted: #8B7A75;
+  --muted-foreground: #B09E99;
+  --muted-light: #A89691;
+  
+  /* Accent - Soft Blush (darker for dark mode) */
+  --accent: #3A2F2B;
+  --accent-foreground: #F5F3F2;
+  --accent-hover: #4A3F3B;
+  
+  /* Success */
+  --success: #7FC9C0;
+  --success-foreground: #1A1819;
+  --success-light: #64B6AC;
+  
+  /* Destructive */
+  --destructive: #F5A5B5;
+  --destructive-foreground: #1A1819;
+  --destructive-light: #E85D75;
+  
+  /* Borders & Inputs */
+  --border: rgba(176, 158, 153, 0.2);
+  --border-hover: rgba(176, 158, 153, 0.35);
+  --input: rgba(176, 158, 153, 0.1);
+  --input-background: #2A2728;
+  --input-border: rgba(176, 158, 153, 0.25);
+  --input-focus: #7FC9C0;
+  
+  /* Switch */
+  --switch-background: #8B7A75;
+  --switch-active: #7FC9C0;
+  
+  /* Typography */
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --font-weight-semibold: 600;
+  
+  /* Focus & Ring */
+  --ring: #7FC9C0;
+  --ring-offset: #1A1819;
+  
+  /* Charts */
+  --chart-1: #7FC9C0;
+  --chart-2: #D4A690;
+  --chart-3: #8B7A75;
+  --chart-4: #B09E99;
+  --chart-5: #9DD9D1;
+  
+  /* Sidebar */
+  --sidebar: #242122;
+  --sidebar-foreground: #F5F3F2;
+  --sidebar-primary: #7FC9C0;
+  --sidebar-primary-foreground: #1A1819;
+  --sidebar-accent: #3A2F2B;
+  --sidebar-accent-foreground: #F5F3F2;
+  --sidebar-border: rgba(176, 158, 153, 0.2);
+  --sidebar-ring: #7FC9C0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-light: var(--primary-light);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-hover: var(--secondary-hover);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted-light: var(--muted-light);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-hover: var(--accent-hover);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-success-light: var(--success-light);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-light: var(--destructive-light);
+  --color-border: var(--border);
+  --color-border-hover: var(--border-hover);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-input-border: var(--input-border);
+  --color-input-focus: var(--input-focus);
+  --color-switch-background: var(--switch-background);
+  --color-switch-active: var(--switch-active);
+  --color-ring: var(--ring);
+  --color-ring-offset: var(--ring-offset);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    outline-color: var(--ring);
+    outline-opacity: 0.5;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    background: linear-gradient(to bottom, var(--background) 0%, var(--soft-blush) 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  /* Gradient utilities */
+  .gradient-primary {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  }
+  
+  .gradient-secondary {
+    background: linear-gradient(135deg, var(--secondary) 0%, var(--peach-fuzz) 100%);
+  }
+  
+  .gradient-accent {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--soft-blush) 100%);
+  }
+  
+  .gradient-teal-aqua {
+    background: linear-gradient(135deg, var(--tropical-teal) 0%, var(--icy-aqua) 100%);
+  }
+  
+  /* Teal gradient hover effect */
+  .hover-gradient-teal {
+    transition: background 0.3s ease;
+  }
+  
+  .hover-gradient-teal:hover {
+    background: linear-gradient(135deg, var(--tropical-teal) 0%, var(--icy-aqua) 100%);
+  }
+  
+  /* Subtle shadow utilities */
+  .shadow-soft {
+    box-shadow: 0 2px 8px rgba(176, 158, 153, 0.08), 0 1px 3px rgba(176, 158, 153, 0.05);
+  }
+  
+  .shadow-soft-lg {
+    box-shadow: 0 4px 16px rgba(176, 158, 153, 0.1), 0 2px 6px rgba(176, 158, 153, 0.06);
+  }
+  
+  /* Smooth transitions */
+  .transition-smooth {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  /* Hover effects */
+  .hover-lift {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(176, 158, 153, 0.15);
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=' text-']), :not(:has([class^='text-'])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
